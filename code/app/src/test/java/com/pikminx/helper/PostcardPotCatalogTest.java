@@ -2,6 +2,7 @@ package com.pikminx.helper;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNull;
+import static org.junit.Assert.assertTrue;
 
 import java.util.List;
 
@@ -23,15 +24,18 @@ public final class PostcardPotCatalogTest {
     @Test
     public void exposesTheExactBuiltInColorListsWithoutOcrMerge() {
         assertEquals(4, PostcardPotCatalog.categories().size());
-        assertEquals(49, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.WHITE).size());
-        assertEquals(40, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.YELLOW).size());
-        assertEquals(43, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.RED).size());
-        assertEquals(31, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.BLUE).size());
-        assertEquals(163, PostcardPotCatalog.allNames().size());
+        assertEquals(50, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.WHITE).size());
+        assertEquals(41, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.YELLOW).size());
+        assertEquals(44, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.RED).size());
+        assertEquals(32, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.BLUE).size());
+        assertEquals(167, PostcardPotCatalog.allNames().size());
         assertEquals(List.of("白色百合", "白色彼岸花"),
                 PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.WHITE).subList(0, 2));
         assertEquals("藍色矮牽牛", PostcardPotCatalog.namesForColor(
                 PostcardPotCatalog.Color.BLUE).get(30));
+        for (PostcardPotCatalog.Color color : PostcardPotCatalog.Color.values()) {
+            assertTrue(PostcardPotCatalog.contains(color.label() + "酢漿草"));
+        }
         for (PostcardPotCatalog.Color color : PostcardPotCatalog.Color.values()) {
             List<String> names = PostcardPotCatalog.namesForColor(color);
             String prefix = color.label();

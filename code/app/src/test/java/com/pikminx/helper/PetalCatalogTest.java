@@ -32,7 +32,7 @@ public final class PetalCatalogTest {
 
         assertEquals(petals.size(), unique.size());
         assertEquals(new HashSet<>(PostcardPotCatalog.allNames()), unique);
-        assertEquals(163, PetalCatalog.size());
+        assertEquals(167, PetalCatalog.size());
         assertEquals(PostcardPotCatalog.allNames(), PetalCatalog.petals());
         assertTrue(PetalCatalog.contains("白色花瓣"));
         assertTrue(PetalCatalog.contains("白色九重葛"));

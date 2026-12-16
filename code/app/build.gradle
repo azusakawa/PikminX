@@ -25,8 +25,8 @@ android {
         applicationId "com.pikminx.helper"
         minSdk 30
         targetSdk 35
-        versionCode 378
-        versionName "3.2.2"
+        versionCode 379
+        versionName "3.2.3"
         buildConfigField "boolean", "GEOMETRY_VALIDATION", "false"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
