@@ -24,11 +24,11 @@ public final class PostcardPotCatalogTest {
     @Test
     public void exposesTheExactBuiltInColorListsWithoutOcrMerge() {
         assertEquals(4, PostcardPotCatalog.categories().size());
-        assertEquals(50, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.WHITE).size());
-        assertEquals(41, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.YELLOW).size());
+        assertEquals(51, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.WHITE).size());
+        assertEquals(42, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.YELLOW).size());
         assertEquals(44, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.RED).size());
-        assertEquals(32, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.BLUE).size());
-        assertEquals(167, PostcardPotCatalog.allNames().size());
+        assertEquals(33, PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.BLUE).size());
+        assertEquals(170, PostcardPotCatalog.allNames().size());
         assertEquals(List.of("白色百合", "白色彼岸花"),
                 PostcardPotCatalog.namesForColor(PostcardPotCatalog.Color.WHITE).subList(0, 2));
         assertEquals("藍色矮牽牛", PostcardPotCatalog.namesForColor(

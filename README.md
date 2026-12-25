@@ -1,12 +1,12 @@
-# PikminX 3.2.3
+# PikminX 3.2.4
 
-此專案包含 PikminX 3.2.3 版本的 Android 原始碼。
+此專案包含 PikminX 3.2.4 版本的 Android 原始碼。
 
 ## 專案資訊
 
 - Android application ID：`com.pikminx.helper`
-- 版本名稱：`3.2.3`
-- 版本代碼：`379`
+- 版本名稱：`3.2.4`
+- 版本代碼：`380`
 - Android Gradle Plugin：`8.7.3`
 - Java：`17`
 - Android SDK：`compileSdk 35`、`minSdk 30`、`targetSdk 35`
